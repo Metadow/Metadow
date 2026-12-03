@@ -2,6 +2,8 @@
 
 if you see someone saying im a shotacon, know that they are a retard backstabbing ex friend who loves to lie! theres no coherent proof. its just me being shown shota and loli porn by that ex friend and telling me to explain why i interact with that media, when i never did up until that point. 
 and NO i was already OVER THIS. but why do i get a dm from my other friend saying that i got a call out on me??? i thought we talked about all of this, asriel! you can leave me alone now! im not a shotacon like you want me to be! thank you!!!
+
+and; to asriel, please stop harassing me! stop making alt accounts just so you can whisper me on ponytown. and dont sign my ata. you said it yourself, you hate me and never wanna talk to me again, and im saying its mutual! so PLEASE my god drop it...
 ***
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=hvvqvjs480cxuz08mw5u083li&cover_image=true&theme=natemoo-re&background_color=121212&interchange=true&bar_color=D40000&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=hvvqvjs480cxuz08mw5u083li&redirect=true)
