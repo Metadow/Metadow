@@ -11,7 +11,7 @@
 
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=DotGothic16&size=49&duration=1&color=D4D4D4&center=true&multiline=true&repeat=false&width=435&height=60&lines=SHADOW)
-![Typing SVG](https://readme-typing-svg.demolab.com?font=DotGothic16&size=30&duration=1&color=D4D4D4&center=true&multiline=true&repeat=false&width=735&height=45&lines=8TEEN+%E3%80%80HE%2FHIM%E3%80%80+UNLABELLED+QUEER%E2%A0%80)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=DotGothic16&size=30&duration=1&color=D4D4D4&center=true&multiline=true&repeat=false&width=735&height=45&lines=8TEEN+%E3%80%80HE%2FHIM%E3%80%80+UNLABELED+QUEER%E2%A0%80)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=DotGothic16&size=30&duration=1&color=D40000&center=true&multiline=true&repeat=false&width=235&height=55&lines=SIGN+ATA)](https://metadow.atabook.org)
 
